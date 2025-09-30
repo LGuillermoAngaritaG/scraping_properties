@@ -1,0 +1,10 @@
+[project]
+name = "scraper"
+version = "0.1.0"
+description = "This project is a showcase on how we can extract information from a website with github actions"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pandas>=2.3.3",
+    "scrapy>=2.13.3",
+]
